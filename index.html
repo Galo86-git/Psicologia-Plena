@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="María Victoria González Orsi — Psicóloga Cognitiva. Cursos online de mindfulness, regulación emocional y bienestar." />
+  <title>Vicky González Orsi — Psicóloga Cognitiva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">Vicky González Orsi</div>
+    <ul class="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#cursos">Cursos</a></li>
+      <li><a href="#faq">Preguntas</a></li>
+      <li><a href="#newsletter">Contacto</a></li>
+    </ul>
+    <a href="#cursos" class="nav-cta">Ver cursos</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#inicio" onclick="closeMobile()">Inicio</a></li>
+      <li><a href="#cursos" onclick="closeMobile()">Cursos</a></li>
+      <li><a href="#faq" onclick="closeMobile()">Preguntas</a></li>
+      <li><a href="#newsletter" onclick="closeMobile()">Contacto</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <div class="hero-tag">Psicología Cognitiva</div>
+      <h1>Hola, soy <span>Vicky</span> y estoy acá para acompañarte</h1>
+      <p>Soy María Victoria González Orsi, psicóloga cognitiva. Mi misión es acompañarte con herramientas concretas y compasivas para que puedas entenderte mejor, manejar tus emociones y construir el bienestar que merecés.</p>
+      <div class="hero-btns">
+        <a href="#cursos" class="btn-primary">Explorar cursos</a>
+        <a href="#faq" class="btn-outline">Preguntas frecuentes</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-avatar">
+        <!-- Reemplazá el SVG por tu foto: <img src="img/foto.jpg" alt="Vicky González Orsi" /> -->
+        <svg viewBox="0 0 120 160" fill="none" aria-hidden="true">
+          <circle cx="60" cy="45" r="28" fill="#4a6b4e"/>
+          <path d="M10 155 Q10 100 60 100 Q110 100 110 155" fill="#4a6b4e"/>
+        </svg>
+      </div>
+      <div class="hero-badge">
+        Psicóloga Cognitiva
+        <span>Lic. en Psicología</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CURSOS -->
+  <section class="section section-white" id="cursos">
+    <div class="section-inner">
+      <p class="section-label">Lo más buscado</p>
+      <h2 class="section-title">Cursos pensados para vos</h2>
+      <p class="section-sub">Recursos prácticos basados en la psicología cognitiva para acompañarte en tu proceso de cambio.</p>
+
+      <div class="cursos-grid">
+
+        <div class="curso-card">
+          <div class="curso-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.8" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          </div>
+          <p class="curso-tag">Bienestar</p>
+          <h3 class="curso-name">Mindfulness</h3>
+          <p class="curso-desc">Aprendé a vivir el presente con consciencia plena. Técnicas de atención y regulación emocional para reducir el estrés y la ansiedad del día a día.</p>
+          <div class="curso-footer">
+            <span class="curso-price">$50.000</span>
+            <button class="curso-btn">Ver curso</button>
+          </div>
+        </div>
+
+        <div class="curso-card">
+          <div class="curso-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.8" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <p class="curso-tag">Emociones</p>
+          <h3 class="curso-name">Regulación Emocional</h3>
+          <p class="curso-desc">Herramientas cognitivas para identificar, comprender y gestionar tus emociones. Dejá de reaccionar de forma automática y empezá a elegir.</p>
+          <div class="curso-footer">
+            <span class="curso-price">$50.000</span>
+            <button class="curso-btn">Ver curso</button>
+          </div>
+        </div>
+
+        <div class="curso-card">
+          <div class="curso-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.8" fill="none" stroke="currentColor"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <p class="curso-tag">Vínculos</p>
+          <h3 class="curso-name">Comunicación Asertiva</h3>
+          <p class="curso-desc">Aprendé a expresarte con claridad y respeto en tus relaciones personales y laborales. Poné límites sin culpa y decí lo que necesitás.</p>
+          <div class="curso-footer">
+            <span class="curso-price">$50.000</span>
+            <button class="curso-btn">Ver curso</button>
+          </div>
+        </div>
+
+        <div class="curso-card">
+          <div class="curso-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.8" fill="none" stroke="currentColor"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <p class="curso-tag">Autoconocimiento</p>
+          <h3 class="curso-name">Pensamientos y Creencias</h3>
+          <p class="curso-desc">Identificá los pensamientos automáticos y creencias que te limitan. Transformalos en recursos desde la terapia cognitiva.</p>
+          <div class="curso-footer">
+            <span class="curso-price">$50.000</span>
+            <button class="curso-btn">Ver curso</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-sage" id="faq">
+    <div class="section-inner">
+      <p class="section-label">Preguntas frecuentes</p>
+      <h2 class="section-title">Todo lo que querés saber</h2>
+      <div class="faq-list">
+
+        <div class="faq-item open">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>¿Los cursos reemplazan la terapia psicológica?</span>
+            <div class="faq-icon">
+              <svg viewBox="0 0 14 14" stroke-width="2" fill="none" stroke="white"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg>
+            </div>
+          </div>
+          <p class="faq-a">No, los cursos son herramientas de psicoeducación y bienestar, no un tratamiento terapéutico. Son ideales como complemento de un proceso de terapia o como un primer paso de autoconocimiento. Si estás atravesando una crisis, te recomiendo que consultes con un profesional de salud mental.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>¿Cuánto tiempo tengo acceso al curso una vez que lo compro?</span>
+            <div class="faq-icon">
+              <svg viewBox="0 0 14 14" stroke-width="2" fill="none" stroke="white"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg>
+            </div>
+          </div>
+          <p class="faq-a">Tenés acceso por 6 meses desde la fecha de compra. Podés ver el contenido a tu ritmo, las veces que necesites, dentro de ese período. Si necesitás más tiempo, podés consultar por una extensión.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>¿Necesito conocimientos previos de psicología?</span>
+            <div class="faq-icon">
+              <svg viewBox="0 0 14 14" stroke-width="2" fill="none" stroke="white"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg>
+            </div>
+          </div>
+          <p class="faq-a">Para nada. Todos los cursos están pensados para personas sin formación previa. El lenguaje es claro, accesible y con ejemplos cotidianos para que puedas aplicar lo aprendido desde el primer módulo.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>¿Puedo hacer los cursos desde el celular?</span>
+            <div class="faq-icon">
+              <svg viewBox="0 0 14 14" stroke-width="2" fill="none" stroke="white"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg>
+            </div>
+          </div>
+          <p class="faq-a">Sí, la plataforma es completamente responsive. Podés acceder desde el celular, tablet o computadora en cualquier momento y lugar.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>¿Los cursos tienen certificado de finalización?</span>
+            <div class="faq-icon">
+              <svg viewBox="0 0 14 14" stroke-width="2" fill="none" stroke="white"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg>
+            </div>
+          </div>
+          <p class="faq-a">Sí, al completar el 100% del curso recibís un certificado digital de finalización firmado por mí que podés compartir en tus redes o currículum.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="section" id="newsletter">
+    <div class="newsletter-outer">
+      <div class="newsletter-box">
+        <p class="section-label" style="color: rgba(255,255,255,0.6);">Comunidad</p>
+        <h2 class="section-title" style="color: white; font-size: 1.8rem;">¿Querés seguir creciendo?</h2>
+        <p>Suscribite y recibí contenido exclusivo sobre bienestar, herramientas cognitivas y novedades de mis cursos directamente en tu bandeja de entrada.</p>
+        <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+          <input type="email" placeholder="tu@email.com" required />
+          <button type="submit">Suscribirme</button>
+        </form>
+        <p class="newsletter-ok" id="newsletterOk">¡Gracias! Te sumamos a la comunidad 🌿</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <ul class="footer-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#cursos">Cursos</a></li>
+      <li><a href="#faq">Preguntas</a></li>
+      <li><a href="#newsletter">Contacto</a></li>
+    </ul>
+    <p>Hecho con cariño por <strong>María Victoria González Orsi</strong> · Psicóloga Cognitiva</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
